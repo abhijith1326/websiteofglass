@@ -587,8 +587,8 @@ export default function AboutUs() {
               {/* CLOSING HIGHLIGHT BLUE BANNER FOR CHAIRMAN */}
               <div style={{
                 background: 'linear-gradient(135deg, rgba(10, 37, 64, 0.88) 0%, rgba(15, 23, 42, 0.92) 100%)',
-              border: '1px solid rgba(255, 255, 255, 0.2)',
-              backdropFilter: 'blur(12px)',
+                border: '1px solid rgba(255, 255, 255, 0.2)',
+                backdropFilter: 'blur(12px)',
                 color: '#FFFFFF',
                 borderRadius: '20px',
                 padding: '2rem 2.25rem',
@@ -656,7 +656,7 @@ export default function AboutUs() {
               <div style={{
                 marginTop: '1.25rem',
                 background: 'linear-gradient(135deg, #0A2540 0%, #0F172A 100%)',
-              border: '1px solid rgba(255, 255, 255, 0.2)',
+                border: '1px solid rgba(255, 255, 255, 0.2)',
                 color: '#FFFFFF',
                 padding: '1rem 1.35rem',
                 borderRadius: '16px',
@@ -721,7 +721,7 @@ export default function AboutUs() {
               <div style={{
                 marginTop: '1.25rem',
                 background: 'linear-gradient(135deg, #0A2540 0%, #0F172A 100%)',
-              border: '1px solid rgba(255, 255, 255, 0.2)',
+                border: '1px solid rgba(255, 255, 255, 0.2)',
                 color: '#FFFFFF',
                 padding: '1rem 1.35rem',
                 borderRadius: '16px',
@@ -1090,8 +1090,8 @@ export default function AboutUs() {
               {/* CLOSING HIGHLIGHT BLUE BANNER FOR CEO */}
               <div style={{
                 background: 'linear-gradient(135deg, rgba(10, 37, 64, 0.88) 0%, rgba(15, 23, 42, 0.92) 100%)',
-              border: '1px solid rgba(255, 255, 255, 0.2)',
-              backdropFilter: 'blur(12px)',
+                border: '1px solid rgba(255, 255, 255, 0.2)',
+                backdropFilter: 'blur(12px)',
                 color: '#FFFFFF',
                 borderRadius: '20px',
                 padding: '2rem 2.25rem',

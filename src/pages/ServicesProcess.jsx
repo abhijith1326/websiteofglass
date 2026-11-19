@@ -10,7 +10,6 @@ import {
   ArrowRight,
   Sparkles,
   Award,
-  Play,
   Layers,
   Check,
   Maximize2
@@ -62,16 +61,7 @@ export default function ServicesProcess() {
     return () => clearTimeout(timer);
   }, [showEntrance, startTransition]);
 
-  const handleReplayEntrance = () => {
-    setShowEntrance(true);
-    setStartTransition(false);
-    setWebpageRevealed(false);
-    if (videoRef.current) {
-      videoRef.current.currentTime = 0;
-      videoRef.current.playbackRate = VIDEO_SPEED;
-      videoRef.current.play().catch(() => { });
-    }
-  };
+
 
   // 6 Primary Architectural Glass Services requested by user
   const featuredServices = [
@@ -284,31 +274,7 @@ export default function ServicesProcess() {
         {/* Hero Banner */}
         <section style={{ padding: 'clamp(4rem, 8vw, 6rem) 1.5rem clamp(3rem, 6vw, 4.5rem) 1.5rem', background: 'linear-gradient(180deg, #F8FAFC 0%, #FFFFFF 100%)', borderBottom: '1px solid #E2E8F0', textAlign: 'center', position: 'relative' }}>
 
-          {/* Replay Entrance Animation Button */}
-          <button
-            onClick={handleReplayEntrance}
-            title="Replay Entrance Video Animation"
-            style={{
-              position: 'absolute',
-              top: '1.5rem',
-              right: '1.5rem',
-              background: '#EFF6FF',
-              border: '1px solid #BFDBFE',
-              color: '#1D4ED8',
-              padding: '0.45rem 0.9rem',
-              borderRadius: '9999px',
-              fontSize: '0.75rem',
-              fontWeight: 800,
-              display: 'flex',
-              alignItems: 'center',
-              gap: '0.4rem',
-              cursor: 'pointer',
-              boxShadow: '0 2px 8px rgba(29, 78, 216, 0.1)'
-            }}
-          >
-            <Play size={13} color="#1D4ED8" />
-            <span>Door Opening Video</span>
-          </button>
+
 
           <div style={{ maxWidth: '900px', margin: '0 auto' }}>
             <TypingText

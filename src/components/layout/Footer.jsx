@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Mail, Phone, MapPin, Send } from 'lucide-react';
+import { ShieldCheck, Mail, Phone, MapPin, Send, ExternalLink } from 'lucide-react';
 import { useToast } from '../../context/ToastContext';
 import Logo from '../common/Logo';
 
@@ -67,9 +67,25 @@ export default function Footer() {
               Architectural Advisory
             </h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.875rem', color: '#CBD5E1', marginBottom: '1.5rem' }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.625rem' }}>
-                <MapPin size={16} color="#60A5FA" style={{ flexShrink: 0 }} />
-                <span>HQ & Works, Trivandrum • Distribution Across South India</span>
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.625rem' }}>
+                <MapPin size={16} color="#60A5FA" style={{ flexShrink: 0, marginTop: '3px' }} />
+                <div>
+                  <a
+                    href="https://maps.app.goo.gl/Ni5q3YrNkdbzj4mn8?g_st=aw"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="Open in Google Maps"
+                    style={{ color: 'inherit', textDecoration: 'none', lineHeight: 1.5, display: 'block' }}
+                  >
+                    <span style={{ color: '#F1F5F9', fontWeight: 600, display: 'block', fontSize: '0.8125rem' }}>
+                      CIT Road Near CORDIAL MAGNOLIA, Aarannoor, Surya Nagar, Karamana, Thiruvananthapuram, Keralam 695002
+                    </span>
+                    <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem', color: '#60A5FA', fontSize: '0.75rem', fontWeight: 700, marginTop: '4px' }}>
+                      <span>View on Google Maps</span>
+                      <ExternalLink size={11} />
+                    </span>
+                  </a>
+                </div>
               </div>
               <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.625rem' }}>
                 <Phone size={16} color="#60A5FA" style={{ flexShrink: 0, marginTop: '2px' }} />

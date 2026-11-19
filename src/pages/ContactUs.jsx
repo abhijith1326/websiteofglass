@@ -1,7 +1,10 @@
 import React, { useState } from 'react';
-import { Phone, Mail, Globe, MapPin, Send, MessageSquare, CheckCircle, ShieldCheck, Sparkles } from 'lucide-react';
+import { Phone, Mail, Globe, MapPin, Send, MessageSquare, CheckCircle, ShieldCheck, Sparkles, ExternalLink, Navigation } from 'lucide-react';
 import { useToast } from '../context/ToastContext';
 import FAQSection from '../components/home/FAQSection';
+
+const COMPANY_ADDRESS = 'CIT Road Near CORDIAL MAGNOLIA, Aarannoor, Surya Nagar, Karamana, Thiruvananthapuram, Keralam 695002';
+const GOOGLE_MAPS_URL = 'https://maps.app.goo.gl/Ni5q3YrNkdbzj4mn8?g_st=aw';
 
 export default function ContactUs() {
   const { addToast } = useToast();
@@ -110,19 +113,43 @@ export default function ContactUs() {
                   </div>
                 </div>
 
-                {/* Local Office & Service Location */}
+                {/* Official Office & Experience Centre */}
                 <div className="glass-card-3d" style={{ padding: '1.5rem', borderRadius: '16px', background: 'rgba(15, 23, 42, 0.75)', border: '1px solid rgba(255,255,255,0.12)', display: 'flex', alignItems: 'flex-start', gap: '1rem' }}>
-                  <div style={{ padding: '0.75rem', borderRadius: '12px', background: 'rgba(167, 139, 250, 0.15)', color: '#A78BFA' }}>
+                  <div style={{ padding: '0.75rem', borderRadius: '12px', background: 'rgba(167, 139, 250, 0.15)', color: '#A78BFA', flexShrink: 0 }}>
                     <MapPin size={24} />
                   </div>
-                  <div>
-                    <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#64748B', textTransform: 'uppercase' }}>HQ & Turnkey Installation</div>
-                    <div style={{ fontSize: '1.125rem', fontWeight: 800, color: '#F8FAFC', marginTop: '4px' }}>
-                      Trivandrum & Surrounding Areas, Kerala
+                  <div style={{ flex: 1 }}>
+                    <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#A78BFA', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Headquarters & Works Address</div>
+                    <div style={{ fontSize: '1.05rem', fontWeight: 800, color: '#F8FAFC', marginTop: '4px', lineHeight: 1.5 }}>
+                      {COMPANY_ADDRESS}
                     </div>
-                    <div style={{ fontSize: '0.8125rem', color: '#94A3B8', marginTop: '4px', lineHeight: 1.5 }}>
-                      Precision site measurements, custom fabrication & expert structural mounting.
+                    <div style={{ fontSize: '0.8125rem', color: '#94A3B8', marginTop: '6px', lineHeight: 1.5 }}>
+                      Precision site measurements, custom fabrication & turnkey installation across Trivandrum.
                     </div>
+                    <a
+                      href={GOOGLE_MAPS_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '0.45rem',
+                        marginTop: '0.85rem',
+                        padding: '0.45rem 0.95rem',
+                        borderRadius: '8px',
+                        background: 'rgba(167, 139, 250, 0.15)',
+                        border: '1px solid rgba(167, 139, 250, 0.35)',
+                        color: '#DDD6FE',
+                        fontSize: '0.75rem',
+                        fontWeight: 800,
+                        textDecoration: 'none',
+                        transition: 'all 0.2s ease',
+                      }}
+                    >
+                      <Navigation size={13} />
+                      <span>Open Location on Google Maps</span>
+                      <ExternalLink size={12} />
+                    </a>
                   </div>
                 </div>
 
@@ -276,6 +303,127 @@ export default function ContactUs() {
               )}
             </div>
 
+          </div>
+        </div>
+      </section>
+
+      {/* Dedicated Google Maps Location Showcase */}
+      <section style={{ padding: '4rem 1.5rem 5rem 1.5rem', background: '#070C16', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+        <div style={{ maxWidth: '1240px', margin: '0 auto' }}>
+          <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', color: '#60A5FA', fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: '0.75rem' }}>
+              <MapPin size={16} /> VISIT OUR SHOWROOM & WORKS
+            </div>
+            <h2 style={{ fontSize: 'clamp(2rem, 4vw, 2.75rem)', fontWeight: 900, color: '#FFFFFF', marginBottom: '0.75rem' }}>
+              Our Facility in Thiruvananthapuram
+            </h2>
+            <div style={{ color: '#E2E8F0', fontSize: '1.05rem', maxWidth: '780px', margin: '0 auto 1.5rem auto', lineHeight: 1.6, fontWeight: 600 }}>
+              {COMPANY_ADDRESS}
+            </div>
+            <a
+              href={GOOGLE_MAPS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.65rem',
+                padding: '0.85rem 1.85rem',
+                borderRadius: '9999px',
+                background: 'linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%)',
+                color: '#FFFFFF',
+                fontWeight: 800,
+                fontSize: '0.875rem',
+                textDecoration: 'none',
+                boxShadow: '0 8px 25px rgba(37, 99, 235, 0.4)',
+                transition: 'all 0.25s ease',
+              }}
+            >
+              <Navigation size={18} />
+              <span>Get Directions on Google Maps</span>
+              <ExternalLink size={16} />
+            </a>
+          </div>
+
+          {/* Interactive Google Map Embed Card */}
+          <div
+            className="glass-card-3d"
+            style={{
+              borderRadius: '24px',
+              overflow: 'hidden',
+              background: 'rgba(15, 23, 42, 0.85)',
+              border: '1px solid rgba(96, 165, 250, 0.25)',
+              boxShadow: '0 20px 50px rgba(0, 0, 0, 0.5)',
+              position: 'relative',
+            }}
+          >
+            <div style={{ position: 'relative', width: '100%', height: '420px', background: '#0B132B' }}>
+              <iframe
+                title="Trivandrum Glass and Plywoods Google Map Location"
+                src="https://maps.google.com/maps?q=CIT+Road+Near+CORDIAL+MAGNOLIA+Aarannoor+Surya+Nagar+Karamana+Thiruvananthapuram+Kerala+695002&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="100%"
+                style={{ border: 0, filter: 'invert(90%) hue-rotate(180deg) contrast(90%)' }}
+                allowFullScreen=""
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+              />
+
+              {/* Floating Location Overlay Card */}
+              <div
+                style={{
+                  position: 'absolute',
+                  top: '1.25rem',
+                  left: '1.25rem',
+                  background: 'rgba(11, 19, 43, 0.94)',
+                  backdropFilter: 'blur(12px)',
+                  WebkitBackdropFilter: 'blur(12px)',
+                  border: '1px solid rgba(255, 255, 255, 0.2)',
+                  borderRadius: '16px',
+                  padding: '1.25rem',
+                  maxWidth: '360px',
+                  boxShadow: '0 12px 30px rgba(0, 0, 0, 0.6)',
+                  color: '#FFFFFF',
+                  zIndex: 2,
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', marginBottom: '0.4rem' }}>
+                  <div style={{ width: '10px', height: '10px', borderRadius: '50%', background: '#34D399', boxShadow: '0 0 10px #34D399' }} />
+                  <span style={{ fontSize: '0.72rem', fontWeight: 800, color: '#34D399', textTransform: 'uppercase', letterSpacing: '0.06em' }}>
+                    Open For Consultations
+                  </span>
+                </div>
+                <div style={{ fontSize: '1.05rem', fontWeight: 900, marginBottom: '0.35rem' }}>
+                  Trivandrum Glass & Plywoods
+                </div>
+                <div style={{ fontSize: '0.8125rem', color: '#CBD5E1', lineHeight: 1.5, marginBottom: '0.85rem' }}>
+                  {COMPANY_ADDRESS}
+                </div>
+                <a
+                  href={GOOGLE_MAPS_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '0.5rem',
+                    padding: '0.6rem 1rem',
+                    borderRadius: '8px',
+                    background: '#2563EB',
+                    color: '#FFFFFF',
+                    fontSize: '0.75rem',
+                    fontWeight: 800,
+                    textDecoration: 'none',
+                    letterSpacing: '0.02em',
+                  }}
+                >
+                  <Navigation size={13} />
+                  <span>Get Driving Directions</span>
+                  <ExternalLink size={12} />
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>

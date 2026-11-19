@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronDown, HelpCircle, Sparkles, MapPin, Phone, Mail, ArrowRight } from 'lucide-react';
+import { ChevronDown, HelpCircle, Sparkles, MapPin, Phone, Mail, ArrowRight, ExternalLink } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 export default function FAQSection({ showQuickAnswer = true, background = '#04070D' }) {
@@ -53,8 +53,8 @@ export default function FAQSection({ showQuickAnswer = true, background = '#0407
   ];
 
   const localAreas = [
-    'Trivandrum', 'Thiruvananthapuram', 'Kazhakkoottam', 'Sreekaryam', 
-    'Pattom', 'Kowdiar', 'Vellayambalam', 'Peroorkada', 
+    'Trivandrum', 'Thiruvananthapuram', 'Kazhakkoottam', 'Sreekaryam',
+    'Pattom', 'Kowdiar', 'Vellayambalam', 'Peroorkada',
     'Ulloor', 'Kesavadasapuram', 'Vattiyoorkavu', 'Nemom', 'Kovalam', 'Neyyattinkara'
   ];
 
@@ -78,7 +78,7 @@ export default function FAQSection({ showQuickAnswer = true, background = '#0407
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchemaData) }} />
 
       <div style={{ maxWidth: '1240px', margin: '0 auto', position: 'relative', zIndex: 2 }}>
-        
+
         {/* AEO Quick Answer Card */}
         {showQuickAnswer && (
           <div
@@ -237,9 +237,12 @@ export default function FAQSection({ showQuickAnswer = true, background = '#0407
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', color: '#34D399', fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', marginBottom: '0.875rem' }}>
             <MapPin size={16} /> LOCAL FABRICATION & INSTALLATION SERVICES
           </div>
-          <h4 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#FFFFFF', marginBottom: '0.65rem' }}>
+          <h4 style={{ fontSize: '1.25rem', fontWeight: 800, color: '#FFFFFF', marginBottom: '0.4rem' }}>
             Serving Trivandrum & Surrounding Districts
           </h4>
+          <p style={{ color: '#93C5FD', fontSize: '0.875rem', fontWeight: 700, margin: '0 auto 1.25rem auto', maxWidth: '780px' }}>
+            📍 CIT Road Near CORDIAL MAGNOLIA, Aarannoor, Surya Nagar, Karamana, Thiruvananthapuram, Keralam 695002
+          </p>
           <p style={{ color: '#94A3B8', fontSize: '0.875rem', lineHeight: 1.6, maxWidth: '750px', margin: '0 auto 1.5rem auto' }}>
             Direct site survey, consultation, and turnkey installation teams available across:
           </p>
@@ -300,6 +303,28 @@ export default function FAQSection({ showQuickAnswer = true, background = '#0407
             >
               <Phone size={15} />
               <span>Call +91 8075 064 109</span>
+            </a>
+            <a
+              href="https://maps.app.goo.gl/Ni5q3YrNkdbzj4mn8?g_st=aw"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.5rem',
+                padding: '0.75rem 1.35rem',
+                borderRadius: '9999px',
+                border: '1px solid rgba(96, 165, 250, 0.35)',
+                background: 'rgba(37, 99, 235, 0.12)',
+                color: '#93C5FD',
+                fontWeight: 800,
+                fontSize: '0.8125rem',
+                textDecoration: 'none',
+              }}
+            >
+              <MapPin size={15} />
+              <span>Location on Google Maps</span>
+              <ExternalLink size={12} />
             </a>
             <Link
               to="/contact"

@@ -43,11 +43,11 @@
 
 .trivandrum-brand-logo:hover {
   transform: translateY(-1px) scale(1.02);
-  filter: drop-shadow(0 4px 12px rgba(29, 78, 216, 0.2));
+  filter: drop-shadow(0 4px 14px rgba(245, 158, 11, 0.35));
 }
 
 .trivandrum-brand-logo img {
-  height: 46px;
+  height: 78px;
   width: auto;
   object-fit: contain;
 }

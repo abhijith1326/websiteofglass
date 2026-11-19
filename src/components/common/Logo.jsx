@@ -4,19 +4,20 @@ import { Link } from 'react-router-dom';
 export default function Logo({ variant = 'dark', size = 'medium', className = '', onClick }) {
   // Height map for responsive rendering
   const heightMap = {
-    small: '42px',
-    medium: '54px',
-    large: '70px'
+    small: '56px',
+    medium: '78px',
+    large: '96px',
+    xlarge: '120px'
   };
 
-  const logoHeight = heightMap[size] || heightMap.medium;
+  const logoHeight = heightMap[size] || (typeof size === 'number' ? `${size}px` : size) || heightMap.medium;
 
-  // Choose appropriate logo image for background variant
-  let logoSrc = '/logo-white-text.png';
+  // Gold 3D Trivandrum Glass and Plywood Logo
+  let logoSrc = '/logo.png?v=2';
   if (variant === 'light') {
-    logoSrc = '/logo-transparent.png';
-  } else if (variant === 'badge') {
-    logoSrc = '/logo.png';
+    logoSrc = '/logo-transparent.png?v=2';
+  } else if (variant === 'white-text') {
+    logoSrc = '/logo-white-text.png?v=2';
   }
 
   const isBadge = variant === 'badge';
@@ -26,14 +27,14 @@ export default function Logo({ variant = 'dark', size = 'medium', className = ''
       <style>{`
         @media (max-width: 768px) {
           .trivandrum-brand-logo-img {
-            height: 42px !important;
-            max-height: 42px !important;
+            height: 64px !important;
+            max-height: 64px !important;
           }
         }
         @media (max-width: 480px) {
           .trivandrum-brand-logo-img {
-            height: 36px !important;
-            max-height: 36px !important;
+            height: 54px !important;
+            max-height: 54px !important;
           }
         }
       `}</style>
@@ -53,11 +54,11 @@ export default function Logo({ variant = 'dark', size = 'medium', className = ''
             boxShadow: '0 4px 16px rgba(0,0,0,0.12)',
           } : {})
         }}
-        title="TRAVANCORE GLASS AND PLYWOOD"
+        title="TRIVANDRUM GLASS AND PLYWOOD"
       >
         <img
           src={logoSrc}
-          alt="TRAVANCORE GLASS AND PLYWOOD Logo"
+          alt="TRIVANDRUM GLASS AND PLYWOOD Logo"
           className="trivandrum-brand-logo-img"
           style={{
             height: logoHeight,

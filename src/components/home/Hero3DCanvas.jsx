@@ -1,6 +1,4 @@
 import React, { useRef, useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Sparkles, Play, Pause } from 'lucide-react';
 import { useAudioFX } from '../../context/AudioFXContext';
 import { useSampleCart } from '../../context/SampleCartContext';
 import RotatingBadge from '../common/RotatingBadge';
@@ -563,29 +561,6 @@ export default function Hero3DCanvas() {
         {/* LEFT WRITINGS - Dynamic Content Updating on Scroll */}
         <div className="hero-3d-writings-block" style={{ maxWidth: '580px', marginTop: '-4rem' }}>
           <div key={currentStageData.id} className="hero-stage-content">
-            {/* Stage Indicator Badge */}
-            <div
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '0.6rem',
-                padding: '0.42rem 1.1rem',
-                borderRadius: '9999px',
-                background: currentStageData.badgeBg,
-                border: `1px solid ${currentStageData.badgeBorder}`,
-                color: currentStageData.badgeColor,
-                fontSize: '0.75rem',
-                fontWeight: 800,
-                letterSpacing: '0.08em',
-                marginBottom: '1.25rem',
-                backdropFilter: 'blur(10px)',
-                boxShadow: `0 4px 18px ${currentStageData.badgeBg}`,
-              }}
-            >
-              <Sparkles size={14} />
-              <span>STAGE {currentStageData.stageNum} / 03 • {currentStageData.badge}</span>
-            </div>
-
             {/* Dynamic Headline */}
             <h1
               className="hero-3d-headline"
@@ -646,53 +621,7 @@ export default function Hero3DCanvas() {
         </div>
       </div>
 
-      {/* Mobile Interactive Playback Pill & Swipe Prompt */}
-      {isMobile && (
-        <div
-          style={{
-            position: 'absolute',
-            left: '1rem',
-            bottom: 'calc(clamp(3.75rem, 8vh, 5.5rem) + env(safe-area-inset-bottom, 0px))',
-            zIndex: 25,
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.6rem',
-            background: 'rgba(8, 12, 20, 0.82)',
-            backdropFilter: 'blur(16px)',
-            WebkitBackdropFilter: 'blur(16px)',
-            border: '1px solid rgba(255, 255, 255, 0.15)',
-            borderRadius: '9999px',
-            padding: '0.35rem 0.85rem',
-            boxShadow: '0 8px 30px rgba(0, 0, 0, 0.7)',
-          }}
-        >
-          <button
-            onClick={toggleAutoPlay}
-            aria-label={isPlayingAuto ? 'Pause impact test' : 'Play hammer impact test'}
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '0.35rem',
-              background: isPlayingAuto ? '#EF4444' : '#2563EB',
-              color: '#FFFFFF',
-              border: 'none',
-              borderRadius: '9999px',
-              padding: '0.3rem 0.75rem',
-              fontSize: '0.74rem',
-              fontWeight: 800,
-              cursor: 'pointer',
-              boxShadow: isPlayingAuto ? '0 0 14px rgba(239, 68, 68, 0.6)' : '0 0 14px rgba(37, 99, 235, 0.6)',
-              transition: 'all 0.2s ease',
-            }}
-          >
-            {isPlayingAuto ? <Pause size={12} /> : <Play size={12} />}
-            <span>{isPlayingAuto ? 'Pause' : 'Play Strike'}</span>
-          </button>
-          <span style={{ fontSize: '0.72rem', color: '#94A3B8', fontWeight: 700, letterSpacing: '0.02em' }}>
-            {Math.round(frameProgress * 100)}%
-          </span>
-        </div>
-      )}
+
 
       {/* Floating Rotating 65 Years Badge */}
       <div
