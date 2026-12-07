@@ -149,11 +149,9 @@ export default function Products() {
       description: 'Precision glass processing including tempering, bending, laminating & custom IGU.',
       items: [
         { name: 'Tempered Glass', spec: 'Thermal toughened safety glass 5x stronger than regular glass.', img: '/assets/images/toughened-glass.png' },
-        { name: 'Heat-Strengthened Glass', spec: 'Heat-treated glass engineered for spandrel & facade resistance.', img: '/assets/images/fire-rated-glass.jpg' },
         { name: 'Laminated Glass', spec: 'Acoustic PVB & SGP structural laminated safety glass.', img: '/assets/images/laminated-glass.png' },
         { name: 'Bent Glass', spec: 'Custom curved toughened & laminated glass for corners & domes.', img: '/assets/images/curved-glass.png' },
         { name: 'Insulated Glass Units', spec: 'Custom double & triple insulated glass assembly for project specs.', img: '/assets/images/insulated-glass.png' },
-        { name: 'Custom Glass Solutions', spec: 'Bespoke glass processing, CNC cutout, beveling & frosting.', img: '/assets/images/decorative-glass-solutions.jpg' },
       ]
     }
   ];

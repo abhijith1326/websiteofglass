@@ -61,19 +61,6 @@ export default function Projects() {
       description: 'Contemporary double-height loft architectural glass system featuring sleek matte-black aluminum structural framing, sound-attenuated meeting partitions, and custom mezzanine safety glass.'
     },
     {
-      id: 'saint-gobain',
-      name: 'SAINT GOBAIN',
-      category: 'CORPORATE',
-      subtitle: 'High-Performance Architectural Glass',
-      location: 'Kerala',
-      scope: 'Facade | Interiors',
-      buttonTheme: 'blue',
-      buttonText: 'View Gallery',
-      image: '/assets/images/saint_gobain.jpg',
-      specs: ['High-Performance Low-E Solar Control', 'Frameless Spider Glazing', 'Acoustic Glass Conference Enclosures', 'Fire-Rated Safety Barriers'],
-      description: 'Corporate glass showcase utilizing premier Saint-Gobain Low-E high-efficiency solar control glazing, spider-fitting glass facade systems, and precision acoustic conference partitions.'
-    },
-    {
       id: 'cashify-store',
       name: 'CASHIFY STORE',
       category: 'RETAIL',
@@ -292,6 +279,7 @@ export default function Projects() {
             </div>
 
             {/* Top-Right "View All Projects →" Button */}
+            {allProjects.length > 8 && (
             <div className="view-all-btn-desktop" style={{
               position: 'absolute',
               right: 0,
@@ -330,6 +318,7 @@ export default function Projects() {
                 <ArrowRight size={15} />
               </button>
             </div>
+            )}
 
           </div>
 

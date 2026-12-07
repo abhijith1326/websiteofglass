@@ -69,7 +69,7 @@ export default function ServicesProcess() {
       id: 'glass-partition',
       title: 'Glass Partition',
       subtitle: 'Acoustic & Office Interior Partition Walls',
-      image: '/assets/images/glass-partitions.png',
+      image: '/assets/images/glass_partition_service.jpg',
       badge: 'POPULAR SOLUTION',
       desc: 'Precision engineered acoustic glass partition walls designed for modern offices, conference rooms, and open-plan luxury interiors. Provides maximum natural light with superior acoustic insulation.',
       specs: ['10mm - 12mm Toughened / Laminated Glass', 'Acoustic Sound Rating up to 45dB', 'Minimalist Aluminum Perimeter Channels', 'Custom Frosted & Patterned Film Options']
